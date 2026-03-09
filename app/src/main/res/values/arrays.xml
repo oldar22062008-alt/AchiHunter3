@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Игры</item>
+        <item>Спорт</item>
+        <item>Работа</item>
+        <item>Учеба</item>
+        <item>Хобби</item>
+        <item>Личное</item>
+        <item>Другое</item>
+    </string-array>
+</resources>

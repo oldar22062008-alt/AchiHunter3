@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AchiHunter3</string>
+
+    <!-- Общие строки -->
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="add">Добавить</string>
+    <string name="close">Закрыть</string>
+
+    <!-- Description для accessibility -->
+    <string name="back_button_desc">Назад</string>
+    <string name="achievement_image_desc">Изображение достижения</string>
+
+    <!-- Заглушки для примера -->
+    <string name="sample_title">Название достижения</string>
+    <string name="sample_category">Категория: Игры</string>
+    <string name="sample_date">12.03.2026</string>
+    <string name="sample_difficulty">Сложно</string>
+    <string name="description_label">Описание</string>
+    <string name="sample_description">Здесь будет подробное описание достижения...</string>
+
+    <!-- Кнопки в диалоге -->
+    <string name="add_photo">Добавить фото</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="choose_from_gallery">Выбрать из галереи</string>
+
+    <!-- Сообщения -->
+    <string name="no_camera_permission">Нет разрешения на камеру</string>
+    <string name="no_storage_permission">Нет разрешения на чтение файлов</string>
+    <string name="file_create_error">Ошибка создания файла</string>
+    <string name="achievement_updated">Достижение обновлено</string>
+    <string name="achievement_added">Достижение добавлено</string>
+    <string name="achievement_deleted">Удалено</string>
+
+    <!-- Диалог удаления -->
+    <string name="delete_title">Удаление</string>
+    <string name="delete_message">Удалить достижение "%s"?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <!-- Поля ввода -->
+    <string name="title_hint">Название</string>
+    <string name="category_hint">Категория</string>
+    <string name="date_hint">Дата получения</string>
+    <string name="description_hint">Описание</string>
+
+    <!-- Статистика -->
+    <string name="stats_format">Всего: %d • Получено: %d</string>
+    <string name="total">Всего</string>
+    <string name="unlocked">Получено</string>
+
+    <!-- Сложность -->
+    <string-array name="difficulty_levels">
+        <item>Легко</item>
+        <item>Просто</item>
+        <item>Средне</item>
+        <item>Нормально</item>
+        <item>Сложно</item>
+    </string-array>
+</resources>
